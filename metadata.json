@@ -1,0 +1,6 @@
+{
+  "name": "ARC Presentation Player",
+  "description": "A high-fidelity kinetic motion presentation deck for the ARC blockchain project, featuring sleek slide transitions, beautiful Persian typography, and interactive simulation widgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
